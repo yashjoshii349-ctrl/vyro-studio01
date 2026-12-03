@@ -1,0 +1,2518 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080808'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23C6FF00' font-family='sans-serif' font-weight='800' font-size='34'%3EV%3C/text%3E%3C/svg%3E"
+    />
+    <title>Vyro Studio – AI UGC Ads That Sell &amp; Scale</title>
+    <meta
+      name="description"
+      content="Creating hyper-realistic AI UGC video ads, AI influencer campaigns, and product commercials that capture attention and drive high-converting ROAS."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Vyro Studio" />
+    <meta property="og:title" content="Vyro Studio – AI UGC Ads That Sell &amp; Scale" />
+    <meta
+      property="og:description"
+      content="Creating hyper-realistic AI UGC video ads, AI influencer campaigns, and product commercials that capture attention and drive high-converting ROAS."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Vyro Studio – AI UGC Ads That Sell &amp; Scale" />
+    <meta
+      name="twitter:description"
+      content="Creating hyper-realistic AI UGC video ads, AI influencer campaigns, and product commercials that capture attention and drive high-converting ROAS."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;1,500;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "Vyro Studio",
+        "description": "Hyper-realistic AI UGC video ads, AI influencer creatives, and commercial video production studio.",
+        "serviceType": [
+          "AI UGC Video Ads",
+          "AI Influencer Videos",
+          "AI Product Commercials",
+          "AI Talking Head Videos",
+          "Social Media Ad Creatives",
+          "Graphic Design & Visuals"
+        ]
+      }
+    </script>
+    <style>
+      :root {
+        --bg: #080808;
+        --bg-elevated: #0b0b0b;
+        --surface: #101010;
+        --surface-2: #121212;
+        --surface-3: #141414;
+        --text: #f5f5f2;
+        --muted: #a1a1aa;
+        --subtle: #71717a;
+        --accent: #c6ff00;
+        --accent-hover: #d7ff47;
+        --border: rgba(255, 255, 255, 0.08);
+        --border-strong: rgba(255, 255, 255, 0.16);
+        --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+        --font-sans: "DM Sans", system-ui, sans-serif;
+        --font-mono: "JetBrains Mono", ui-monospace, monospace;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        background-color: var(--bg);
+        color: var(--text);
+        font-family: var(--font-sans);
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        background-color: var(--bg);
+        color: var(--text);
+        overflow-x: hidden;
+        -webkit-font-smoothing: antialiased;
+        line-height: 1.5;
+      }
+
+      ::selection {
+        background-color: var(--accent);
+        color: var(--bg);
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      .font-display {
+        font-family: var(--font-display);
+        margin: 0;
+      }
+
+      p {
+        margin: 0;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      button,
+      input,
+      select,
+      textarea {
+        font: inherit;
+      }
+
+      .font-mono {
+        font-family: var(--font-mono);
+      }
+
+      .tabular-nums {
+        font-variant-numeric: tabular-nums;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 80rem;
+        margin: 0 auto;
+        padding: 0 1.25rem;
+      }
+
+      @media (min-width: 640px) {
+        .container {
+          padding: 0 2rem;
+        }
+      }
+
+      .hidden {
+        display: none !important;
+      }
+
+      /* Header */
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 40;
+        background: rgba(8, 8, 8, 0.9);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid var(--border);
+      }
+
+      .header-inner {
+        height: 4rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 2rem;
+      }
+
+      .brand-link {
+        font-family: var(--font-display);
+        font-size: 1.125rem;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        white-space: nowrap;
+      }
+
+      .brand-sub {
+        font-size: 0.75rem;
+        font-weight: 400;
+        color: var(--muted);
+      }
+
+      .desktop-nav {
+        display: none;
+        align-items: center;
+        gap: 1.75rem;
+        font-size: 0.875rem;
+        font-weight: 500;
+        color: var(--muted);
+      }
+
+      @media (min-width: 768px) {
+        .desktop-nav {
+          display: flex;
+        }
+      }
+
+      .desktop-nav button {
+        background: none;
+        border: none;
+        color: inherit;
+        cursor: pointer;
+        padding: 0;
+        transition: color 0.15s;
+      }
+
+      .desktop-nav button:hover {
+        color: var(--text);
+        text-decoration: underline;
+        text-underline-offset: 4px;
+      }
+
+      .header-actions {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+      }
+
+      .btn-accent {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        background: var(--accent);
+        color: var(--bg);
+        border: none;
+        border-radius: 0.5rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background-color 0.15s, transform 0.15s;
+        white-space: nowrap;
+      }
+
+      .btn-accent:hover {
+        background: var(--accent-hover);
+      }
+
+      .btn-outline {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        background: transparent;
+        color: var(--text);
+        border: 1px solid var(--border-strong);
+        border-radius: 0.5rem;
+        font-weight: 500;
+        cursor: pointer;
+        transition: border-color 0.15s, background-color 0.15s;
+        white-space: nowrap;
+      }
+
+      .btn-outline:hover {
+        border-color: rgba(255, 255, 255, 0.35);
+        background: rgba(255, 255, 255, 0.05);
+      }
+
+      .header-cta {
+        display: none;
+        padding: 0.5rem 1rem;
+        font-size: 0.75rem;
+      }
+
+      @media (min-width: 640px) {
+        .header-cta {
+          display: inline-flex;
+        }
+      }
+
+      .mobile-menu-btn {
+        display: inline-flex;
+        padding: 0.5rem;
+        border-radius: 0.5rem;
+        border: none;
+        background: transparent;
+        color: #d4d4d8;
+        cursor: pointer;
+      }
+
+      .mobile-menu-btn:hover {
+        color: #fff;
+        background: rgba(255, 255, 255, 0.06);
+      }
+
+      @media (min-width: 768px) {
+        .mobile-menu-btn {
+          display: none;
+        }
+      }
+
+      .mobile-drawer {
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        background: #0d0d0d;
+        padding: 1rem 1.25rem;
+      }
+
+      .mobile-drawer button.nav-item {
+        display: block;
+        width: 100%;
+        text-align: left;
+        padding: 0.625rem 0;
+        background: none;
+        border: none;
+        color: #e4e4e7;
+        font-size: 0.875rem;
+        font-weight: 500;
+        cursor: pointer;
+      }
+
+      .mobile-drawer button.nav-item:hover {
+        color: var(--accent);
+      }
+
+      /* Sections */
+      .section-border {
+        border-bottom: 1px solid var(--border);
+      }
+
+      .section-pad {
+        padding: 5rem 0;
+      }
+
+      @media (min-width: 640px) {
+        .section-pad {
+          padding: 6rem 0;
+        }
+      }
+
+      .eyebrow {
+        font-size: 0.75rem;
+        font-weight: 500;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--accent);
+        margin-bottom: 0.75rem;
+      }
+
+      .section-title {
+        font-size: 1.875rem;
+        font-weight: 700;
+        letter-spacing: -0.025em;
+        line-height: 1.15;
+        color: var(--text);
+      }
+
+      @media (min-width: 640px) {
+        .section-title {
+          font-size: 2.25rem;
+        }
+      }
+
+      .section-header-row {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 1.5rem;
+        margin-bottom: 2.5rem;
+      }
+
+      @media (min-width: 1024px) {
+        .section-header-row {
+          flex-direction: row;
+          align-items: flex-end;
+        }
+      }
+
+      /* Hero */
+      .hero-section {
+        padding: 3rem 0 4rem;
+      }
+
+      @media (min-width: 640px) {
+        .hero-section {
+          padding: 5rem 0 6rem;
+        }
+      }
+
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+        align-items: stretch;
+      }
+
+      @media (min-width: 1024px) {
+        .hero-grid {
+          grid-template-columns: 7fr 5fr;
+          gap: 3rem;
+        }
+      }
+
+      .hero-title {
+        font-size: 2.25rem;
+        font-weight: 700;
+        letter-spacing: -0.03em;
+        line-height: 1.04;
+        max-width: 42rem;
+      }
+
+      @media (min-width: 640px) {
+        .hero-title {
+          font-size: 3rem;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .hero-title {
+          font-size: 3.875rem;
+        }
+      }
+
+      .hero-desc {
+        margin-top: 1.5rem;
+        font-size: 1rem;
+        color: var(--muted);
+        max-width: 36rem;
+        line-height: 1.65;
+      }
+
+      @media (min-width: 640px) {
+        .hero-desc {
+          font-size: 1.125rem;
+        }
+      }
+
+      .hero-buttons {
+        margin-top: 2.25rem;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
+
+      .hero-buttons .btn-accent,
+      .hero-buttons .btn-outline {
+        padding: 0.875rem 1.5rem;
+        font-size: 0.875rem;
+      }
+
+      .hero-reel-card {
+        position: relative;
+        height: 100%;
+        min-height: 300px;
+        border-radius: 1rem;
+        overflow: hidden;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        background: #111;
+        cursor: pointer;
+      }
+
+      @media (min-width: 640px) {
+        .hero-reel-card {
+          min-height: 380px;
+        }
+      }
+
+      .hero-reel-card video {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        transition: transform 0.5s ease-out;
+      }
+
+      .hero-reel-card:hover video {
+        transform: scale(1.03);
+      }
+
+      .hero-reel-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(to top, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.3), transparent);
+      }
+
+      .hero-reel-footer {
+        position: absolute;
+        left: 1.25rem;
+        right: 1.25rem;
+        bottom: 1.25rem;
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 1rem;
+      }
+
+      .play-circle {
+        width: 3rem;
+        height: 3rem;
+        border-radius: 9999px;
+        background: var(--accent);
+        color: var(--bg);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        transition: transform 0.2s;
+      }
+
+      .hero-reel-card:hover .play-circle {
+        transform: scale(1.06);
+      }
+
+      .proof-strip {
+        margin-top: 3.5rem;
+        padding-top: 2.5rem;
+        border-top: 1px solid var(--border);
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+      }
+
+      @media (min-width: 1024px) {
+        .proof-strip {
+          grid-template-columns: repeat(4, 1fr);
+        }
+      }
+
+      .proof-val {
+        font-family: var(--font-mono);
+        font-size: 1.5rem;
+        font-weight: 600;
+        color: var(--text);
+      }
+
+      @media (min-width: 640px) {
+        .proof-val {
+          font-size: 1.875rem;
+        }
+      }
+
+      .proof-label {
+        margin-top: 0.375rem;
+        font-size: 0.8125rem;
+        color: var(--muted);
+      }
+
+      /* Filter tabs */
+      .filter-tabs {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        overflow-x: auto;
+        padding-bottom: 0.75rem;
+        margin-bottom: 2.5rem;
+      }
+
+      .filter-tab {
+        padding: 0.5rem 1rem;
+        border-radius: 0.5rem;
+        font-size: 0.75rem;
+        font-weight: 500;
+        white-space: nowrap;
+        border: 1px solid var(--border);
+        background: var(--surface-2);
+        color: var(--muted);
+        cursor: pointer;
+        transition: all 0.15s;
+      }
+
+      .filter-tab:hover {
+        color: var(--text);
+        border-color: rgba(255, 255, 255, 0.2);
+      }
+
+      .filter-tab.active {
+        background: var(--accent);
+        color: var(--bg);
+        border-color: var(--accent);
+        font-weight: 600;
+      }
+
+      /* Grids & Cards */
+      .projects-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1.75rem;
+      }
+
+      @media (min-width: 768px) {
+        .projects-grid.two-cols {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .projects-grid.three-cols {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .projects-grid.three-cols {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+
+      .designs-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1.75rem;
+      }
+
+      @media (min-width: 640px) {
+        .designs-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .designs-grid {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+
+      .card {
+        border-radius: 1rem;
+        border: 1px solid var(--border);
+        background: var(--surface);
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        transition: border-color 0.2s;
+      }
+
+      .card:hover {
+        border-color: rgba(255, 255, 255, 0.22);
+      }
+
+      .card-media {
+        position: relative;
+        background: var(--surface-3);
+        overflow: hidden;
+        cursor: pointer;
+      }
+
+      .aspect-4-3 {
+        aspect-ratio: 4 / 3;
+      }
+
+      .aspect-9-16 {
+        aspect-ratio: 9 / 16;
+      }
+
+      .card-media img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        transition: transform 0.5s ease-out;
+      }
+
+      .card:hover .card-media img {
+        transform: scale(1.04);
+      }
+
+      .card-media-grad {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(to top, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.2), transparent);
+      }
+
+      .play-pill {
+        position: absolute;
+        bottom: 1rem;
+        right: 1rem;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 0.5rem 0.875rem;
+        border-radius: 9999px;
+        background: var(--accent);
+        color: var(--bg);
+        font-size: 0.75rem;
+        font-weight: 600;
+        border: none;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+        cursor: pointer;
+        transition: transform 0.2s;
+      }
+
+      .card:hover .play-pill {
+        transform: scale(1.05);
+      }
+
+      .view-pill {
+        position: absolute;
+        bottom: 0.875rem;
+        right: 0.875rem;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.375rem;
+        padding: 0.375rem 0.75rem;
+        border-radius: 9999px;
+        background: rgba(0, 0, 0, 0.75);
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        color: #fff;
+        font-size: 0.75rem;
+        font-weight: 500;
+        transition: all 0.2s;
+      }
+
+      .card:hover .view-pill {
+        background: var(--accent);
+        color: var(--bg);
+        border-color: transparent;
+      }
+
+      .card-body {
+        padding: 1.25rem;
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+      }
+
+      .card-meta {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        font-size: 0.75rem;
+        color: var(--muted);
+        margin-bottom: 0.5rem;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+
+      .card-title {
+        font-size: 1.125rem;
+        font-weight: 600;
+        line-height: 1.35;
+        color: var(--text);
+      }
+
+      .card-desc {
+        margin-top: 0.625rem;
+        font-size: 0.875rem;
+        color: var(--muted);
+        line-height: 1.6;
+        flex: 1;
+      }
+
+      .rating-bar {
+        margin-top: 1rem;
+        padding-top: 0.875rem;
+        border-top: 1px solid var(--border);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.5rem;
+      }
+
+      .stars-row {
+        display: flex;
+        align-items: center;
+        gap: 2px;
+      }
+
+      .star-btn {
+        background: none;
+        border: none;
+        padding: 2px;
+        cursor: pointer;
+        color: #52525b;
+        display: inline-flex;
+        transition: transform 0.15s;
+      }
+
+      .star-btn:hover {
+        transform: scale(1.12);
+      }
+
+      .star-svg {
+        width: 14px;
+        height: 14px;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 2;
+      }
+
+      .star-svg.active {
+        color: var(--accent);
+        fill: var(--accent);
+      }
+
+      .rating-count-btn {
+        background: none;
+        border: none;
+        padding: 0;
+        font-family: var(--font-mono);
+        font-size: 0.75rem;
+        color: var(--muted);
+        cursor: pointer;
+      }
+
+      .rating-count-btn:hover {
+        color: var(--accent);
+      }
+
+      /* Graphic design big tagline & fallback */
+      .big-design-title {
+        font-size: 2.25rem;
+        font-weight: 700;
+        letter-spacing: -0.03em;
+        line-height: 1.02;
+      }
+
+      @media (min-width: 640px) {
+        .big-design-title {
+          font-size: 3rem;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .big-design-title {
+          font-size: 3.75rem;
+        }
+      }
+
+      .slot-placeholder {
+        width: 100%;
+        height: 100%;
+        background: #0d0d0d;
+        background-image:
+          linear-gradient(to right, rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+          linear-gradient(to bottom, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+        background-size: 28px 28px;
+        padding: 1.5rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      /* Services */
+      .services-list {
+        border-top: 1px solid var(--border);
+        border-bottom: 1px solid var(--border);
+      }
+
+      .service-row {
+        padding: 1.75rem 0;
+        border-bottom: 1px solid var(--border);
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        align-items: center;
+      }
+
+      .service-row:last-child {
+        border-bottom: none;
+      }
+
+      @media (min-width: 1024px) {
+        .service-row {
+          padding: 2rem 0;
+          grid-template-columns: 4fr 5fr 3fr;
+          gap: 2rem;
+        }
+      }
+
+      /* About */
+      .about-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+        align-items: stretch;
+      }
+
+      @media (min-width: 1024px) {
+        .about-grid {
+          grid-template-columns: 5fr 7fr;
+          gap: 3.5rem;
+        }
+      }
+
+      .portrait-box {
+        border-radius: 1rem;
+        overflow: hidden;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        background: var(--surface);
+        aspect-ratio: 1 / 1;
+        height: 100%;
+      }
+
+      .portrait-box img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: top;
+        display: block;
+      }
+
+      /* Process & Testimonials */
+      .process-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+      }
+
+      @media (min-width: 768px) {
+        .process-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .process-grid {
+          grid-template-columns: repeat(4, 1fr);
+        }
+      }
+
+      .process-card,
+      .review-card {
+        border-radius: 1rem;
+        border: 1px solid var(--border);
+        background: var(--surface);
+        padding: 1.5rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      .review-card {
+        padding: 1.75rem;
+        margin: 0;
+      }
+
+      /* Contact */
+      .contact-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+
+      @media (min-width: 1024px) {
+        .contact-grid {
+          grid-template-columns: 5fr 7fr;
+        }
+      }
+
+      .form-card {
+        border-radius: 1rem;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        background: var(--surface);
+        padding: 1.5rem;
+      }
+
+      @media (min-width: 640px) {
+        .form-card {
+          padding: 2rem;
+        }
+      }
+
+      .form-row-2 {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+      }
+
+      @media (min-width: 640px) {
+        .form-row-2 {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+
+      .field-label {
+        display: block;
+        font-size: 0.75rem;
+        font-weight: 500;
+        color: #d4d4d8;
+        margin-bottom: 0.5rem;
+      }
+
+      .field-input {
+        width: 100%;
+        padding: 0.75rem 1rem;
+        border-radius: 0.5rem;
+        background: var(--bg);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        color: var(--text);
+        font-size: 0.875rem;
+        outline: none;
+        transition: border-color 0.15s;
+      }
+
+      .field-input:focus {
+        border-color: var(--accent);
+      }
+
+      .field-input::placeholder {
+        color: #52525b;
+      }
+
+      /* Footer */
+      .site-footer {
+        border-top: 1px solid var(--border);
+        padding: 2.5rem 0;
+      }
+
+      .footer-inner {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 1.5rem;
+      }
+
+      @media (min-width: 640px) {
+        .footer-inner {
+          flex-direction: row;
+          align-items: center;
+        }
+      }
+
+      /* Modals */
+      .modal-backdrop {
+        position: fixed;
+        inset: 0;
+        z-index: 50;
+        background: rgba(0, 0, 0, 0.88);
+        backdrop-filter: blur(8px);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 1rem;
+        overflow-y: auto;
+      }
+
+      .modal-panel {
+        width: 100%;
+        max-width: 56rem;
+        background: var(--surface);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 1rem;
+        overflow: hidden;
+        box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7);
+      }
+
+      .modal-panel.narrow {
+        max-width: 32rem;
+      }
+
+      .modal-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        padding: 1rem 1.25rem;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      }
+
+      .icon-close-btn {
+        background: none;
+        border: none;
+        color: var(--muted);
+        padding: 0.5rem;
+        border-radius: 0.5rem;
+        cursor: pointer;
+        display: inline-flex;
+      }
+
+      .icon-close-btn:hover {
+        color: #fff;
+        background: rgba(255, 255, 255, 0.06);
+      }
+
+      /* Floating WhatsApp */
+      .wa-widget {
+        position: fixed;
+        bottom: 1.25rem;
+        right: 1.25rem;
+        z-index: 35;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+      }
+
+      .wa-popup {
+        margin-bottom: 0.75rem;
+        width: calc(100vw - 2.5rem);
+        max-width: 20rem;
+        border-radius: 1rem;
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        background: var(--surface);
+        box-shadow: 0 25px 50px rgba(0, 0, 0, 0.75);
+        overflow: hidden;
+      }
+
+      .wa-trigger {
+        height: 3rem;
+        padding: 0 1rem;
+        border-radius: 9999px;
+        background: var(--accent);
+        color: var(--bg);
+        border: none;
+        font-size: 0.75rem;
+        font-weight: 600;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        box-shadow: 0 14px 35px rgba(0, 0, 0, 0.65);
+        cursor: pointer;
+        transition: transform 0.15s, background-color 0.15s;
+      }
+
+      .wa-trigger:hover {
+        background: var(--accent-hover);
+        transform: scale(1.03);
+      }
+
+      /* Toast */
+      .toast-box {
+        position: fixed;
+        top: 5rem;
+        right: 1.25rem;
+        z-index: 60;
+        padding: 0.875rem 1.25rem;
+        border-radius: 0.75rem;
+        border: 1px solid rgba(198, 255, 0, 0.35);
+        background: #141414;
+        color: var(--text);
+        font-size: 0.8125rem;
+        box-shadow: 0 16px 36px rgba(0, 0, 0, 0.65);
+      }
+
+      .toast-box.error {
+        border-color: rgba(239, 68, 68, 0.45);
+        color: #fecaca;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        *,
+        *::before,
+        *::after {
+          transition-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-link">
+          Vyro Studio <span class="brand-sub">/ Portfolio</span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <button type="button" data-scroll="work">Work</button>
+          <button type="button" data-scroll="graphic-design">Design</button>
+          <button type="button" data-scroll="services">Services</button>
+          <button type="button" data-scroll="about">About</button>
+          <button type="button" data-scroll="contact">Contact</button>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="btn-accent header-cta" data-scroll="contact">
+            Let&apos;s Collaborate
+          </button>
+          <button
+            type="button"
+            id="mobile-menu-toggle"
+            class="mobile-menu-btn"
+            aria-label="Toggle navigation menu"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-drawer" class="mobile-drawer hidden">
+        <button type="button" class="nav-item" data-scroll="work">Work</button>
+        <button type="button" class="nav-item" data-scroll="graphic-design">Design</button>
+        <button type="button" class="nav-item" data-scroll="services">Services</button>
+        <button type="button" class="nav-item" data-scroll="about">About</button>
+        <button type="button" class="nav-item" data-scroll="process">Process</button>
+        <button type="button" class="nav-item" data-scroll="contact">Contact</button>
+        <button
+          type="button"
+          class="btn-accent"
+          style="width: 100%; padding: 0.65rem 1rem; margin-top: 0.5rem; font-size: 0.875rem;"
+          data-scroll="contact"
+        >
+          Let&apos;s Collaborate
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- 1. HERO -->
+      <section class="hero-section section-border">
+        <div class="container">
+          <div class="hero-grid">
+            <div style="display: flex; flex-direction: column; justify-content: center;">
+              <p class="eyebrow">AI UGC Creative Direction &amp; Performance Studio</p>
+              <h1 class="hero-title">UGC THAT SELLS. AI THAT SCALES.</h1>
+              <p class="hero-desc">
+                Creating hyper-realistic AI UGC video ads that capture attention and drive conversions.
+              </p>
+              <div class="hero-buttons">
+                <button type="button" class="btn-accent" data-scroll="work">
+                  Explore My Work
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </button>
+                <button type="button" class="btn-outline" data-scroll="contact">
+                  Let&apos;s Collaborate
+                </button>
+              </div>
+            </div>
+
+            <div>
+              <div
+                id="hero-sample-trigger"
+                class="hero-reel-card"
+                role="button"
+                tabindex="0"
+                aria-label="Watch sample project video"
+              >
+                <video
+                  src="/assets/aistudio/Perfume_commercial_script_8843d664_c41a67e1.mp4"
+                  poster="/src/assets/images/hero_ugc_director_1796312089380.jpg"
+                  autoplay
+                  loop
+                  muted
+                  playsinline
+                ></video>
+                <div class="hero-reel-overlay"></div>
+                <div class="hero-reel-footer">
+                  <div>
+                    <p style="font-size: 0.75rem; color: #d4d4d8; margin-bottom: 0.25rem;">
+                      Just a sample — we can make yours even better
+                    </p>
+                    <p class="font-display" style="font-size: 1.125rem; font-weight: 600; color: #fff;">
+                      Watch Sample Project
+                    </p>
+                  </div>
+                  <span class="play-circle">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                      <polygon points="6 3 20 12 6 21 6 3"></polygon>
+                    </svg>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="proof-strip">
+            <div>
+              <p class="proof-val tabular-nums">3.4x</p>
+              <p class="proof-label">Average Paid ROAS across 40+ D2C campaigns</p>
+            </div>
+            <div>
+              <p class="proof-val tabular-nums">48h</p>
+              <p class="proof-label">Turnaround from creative brief to 4K master</p>
+            </div>
+            <div>
+              <p class="proof-val tabular-nums">14M+</p>
+              <p class="proof-label">Paid &amp; organic impressions generated</p>
+            </div>
+            <div>
+              <button
+                type="button"
+                data-scroll="testimonials"
+                style="background: none; border: none; padding: 0; text-align: left; cursor: pointer;"
+              >
+                <p
+                  class="proof-val tabular-nums"
+                  style="color: var(--accent); display: inline-flex; align-items: center; gap: 0.5rem;"
+                >
+                  <span id="hero-avg-rating">5.0</span>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="#C6FF00" stroke="#C6FF00" stroke-width="2">
+                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                  </svg>
+                </p>
+                <p id="hero-rating-count" class="proof-label tabular-nums">
+                  Average client rating (3 reviews)
+                </p>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. PORTFOLIO SHOWCASE -->
+      <section id="work" class="section-pad section-border">
+        <div class="container">
+          <div class="section-header-row">
+            <div>
+              <p class="eyebrow">Selected Productions</p>
+              <h2 class="section-title">Portfolio Showcase</h2>
+            </div>
+            <p style="font-size: 0.875rem; color: var(--muted); max-width: 28rem;">
+              Every ad sample below is built for thumb-stop retention and measurable conversion lift across social feeds.
+            </p>
+          </div>
+
+          <div id="project-filters" class="filter-tabs" role="tablist"></div>
+          <div id="projects-grid" class="projects-grid"></div>
+        </div>
+      </section>
+
+      <!-- 3. GRAPHIC DESIGN STUDIO -->
+      <section
+        id="graphic-design"
+        class="section-pad section-border"
+        style="background: var(--bg-elevated);"
+      >
+        <div class="container">
+          <div class="section-header-row">
+            <div>
+              <p class="eyebrow">Graphic Design Studio</p>
+              <h2 class="big-design-title">AI DESIGN AND VISUALS</h2>
+            </div>
+            <div style="max-width: 28rem;">
+              <p style="font-size: 0.9375rem; color: #d4d4d8; line-height: 1.65;">
+                Alongside video ads, I work as a graphic designer crafting static performance creatives, brand identities, packaging, and campaign posters.
+              </p>
+              <button
+                type="button"
+                id="book-graphic-btn"
+                style="margin-top: 0.75rem; background: none; border: none; padding: 0; color: var(--accent); font-size: 0.75rem; font-weight: 600; display: inline-flex; align-items: center; gap: 0.35rem; cursor: pointer;"
+              >
+                Book Graphic Design
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div id="design-filters" class="filter-tabs" role="tablist"></div>
+          <div id="designs-grid" class="designs-grid"></div>
+        </div>
+      </section>
+
+      <!-- 4. SERVICES -->
+      <section id="services" class="section-pad section-border">
+        <div class="container">
+          <div style="max-width: 42rem; margin-bottom: 3.5rem;">
+            <p class="eyebrow">Capabilities</p>
+            <h2 class="section-title">Ad Formats Built for Attention and Scale</h2>
+          </div>
+
+          <div id="services-list" class="services-list"></div>
+        </div>
+      </section>
+
+      <!-- 5. ABOUT YASH -->
+      <section id="about" class="section-pad section-border">
+        <div class="container">
+          <div class="about-grid">
+            <div>
+              <div class="portrait-box">
+                <img
+                  src="/assets/aistudio/yash_images_2004c8fe.jpeg"
+                  alt="Yash — Vyro Studio Founder"
+                  onerror="this.style.display='none'; this.parentElement.innerHTML='<div style=\'height:100%;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:2rem;font-weight:700;color:var(--accent)\'>YASH</div>';"
+                />
+              </div>
+            </div>
+
+            <div style="display: flex; flex-direction: column; justify-content: center;">
+              <p class="eyebrow">About Yash</p>
+              <h2 class="section-title">
+                Where Performance Copywriting Meets Cinema-Grade AI Synthesis
+              </h2>
+              <p style="margin-top: 1.5rem; font-size: 1rem; color: #d4d4d8; line-height: 1.65;">
+                I&apos;m Yash, founder of Vyro Studio. I built this studio to solve the biggest bottleneck in modern paid media: creative fatigue. Traditional UGC shoots take weeks to cast, ship, film, and edit—while winning ad accounts demand fresh angles every single week.
+              </p>
+              <p style="margin-top: 1rem; font-size: 1rem; color: var(--muted); line-height: 1.65;">
+                By pairing direct-response hook psychology with proprietary AI video generation, hyper-natural voice synthesis, and commercial color grading, I help D2C and SaaS brands launch studio-quality video ads in 48 hours at a fraction of traditional production costs. I also take on work in tailored bundles of AI UGC ads—giving growth teams multi-hook creative packs built for rapid testing and scale.
+              </p>
+              <div
+                style="margin-top: 2rem; padding-top: 1.75rem; border-top: 1px solid var(--border); display: flex; flex-wrap: wrap; gap: 1.5rem; font-size: 0.875rem; color: #d4d4d8;"
+              >
+                <a href="mailto:yashjoshii9784@gmail.com">yashjoshii9784@gmail.com</a>
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. CREATIVE PROCESS -->
+      <section id="process" class="section-pad section-border">
+        <div class="container">
+          <div class="section-header-row" style="margin-bottom: 3.5rem;">
+            <div>
+              <p class="eyebrow">Creative Process</p>
+              <h2 class="section-title">From Brief to Winning Ad in 48 Hours</h2>
+            </div>
+            <p style="font-size: 0.9375rem; color: #d4d4d8; max-width: 28rem; line-height: 1.65;">
+              All four stages below are handled end-to-end by our team. All you have to do is tell us the product you want the AI UGC ad created for—we take care of everything else.
+            </p>
+          </div>
+
+          <div class="process-grid">
+            <div class="process-card">
+              <div>
+                <span class="font-mono tabular-nums" style="font-size: 0.875rem; font-weight: 600; color: var(--accent);">01.</span>
+                <h3 style="margin-top: 1rem; font-size: 1.25rem; font-weight: 600;">Hook &amp; Script Architecture</h3>
+                <p style="margin-top: 0.75rem; font-size: 0.875rem; color: var(--muted); line-height: 1.6;">
+                  We audit your winning angles, competitor fatigue, and customer reviews to write 3–5 pattern-interrupting visual and verbal hooks.
+                </p>
+              </div>
+            </div>
+            <div class="process-card">
+              <div>
+                <span class="font-mono tabular-nums" style="font-size: 0.875rem; font-weight: 600; color: var(--accent);">02.</span>
+                <h3 style="margin-top: 1rem; font-size: 1.25rem; font-weight: 600;">AI Talent &amp; Voice Direction</h3>
+                <p style="margin-top: 0.75rem; font-size: 0.875rem; color: var(--muted); line-height: 1.6;">
+                  Custom-cast hyper-realistic AI creators and studio-grade vocal cadence calibrated for natural eye contact, micro-expressions, and pacing.
+                </p>
+              </div>
+            </div>
+            <div class="process-card">
+              <div>
+                <span class="font-mono tabular-nums" style="font-size: 0.875rem; font-weight: 600; color: var(--accent);">03.</span>
+                <h3 style="margin-top: 1rem; font-size: 1.25rem; font-weight: 600;">Product Integration &amp; Grade</h3>
+                <p style="margin-top: 0.75rem; font-size: 0.875rem; color: var(--muted); line-height: 1.6;">
+                  Seamless product compositing, physical lighting match, bespoke SFX, and kinetic captioning designed for sound-off and sound-on feeds.
+                </p>
+              </div>
+            </div>
+            <div class="process-card">
+              <div>
+                <span class="font-mono tabular-nums" style="font-size: 0.875rem; font-weight: 600; color: var(--accent);">04.</span>
+                <h3 style="margin-top: 1rem; font-size: 1.25rem; font-weight: 600;">Variation Scaling &amp; Delivery</h3>
+                <p style="margin-top: 0.75rem; font-size: 0.875rem; color: var(--muted); line-height: 1.6;">
+                  Delivered in 9:16, 4:5, and 16:9 masters within 48 hours—ready to plug directly into Meta, TikTok, and YouTube ad managers.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. CLIENT RATINGS & TESTIMONIALS -->
+      <section id="testimonials" class="section-pad section-border">
+        <div class="container">
+          <div class="section-header-row" style="margin-bottom: 3.5rem;">
+            <div>
+              <p class="eyebrow">Client Ratings &amp; Reviews</p>
+              <h2 class="section-title">Trusted by Growth Teams &amp; Founders</h2>
+              <div style="margin-top: 1rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem;">
+                <div id="overall-stars-row" class="stars-row" aria-hidden="true"></div>
+                <span id="overall-rating-score" class="font-mono tabular-nums" style="font-size: 0.875rem; font-weight: 600;">
+                  5.0 / 5.0
+                </span>
+                <span style="color: #52525b;">·</span>
+                <span id="overall-rating-count" class="tabular-nums" style="font-size: 0.8125rem; color: var(--muted);">
+                  Based on 3 ratings
+                </span>
+              </div>
+            </div>
+
+            <button
+              type="button"
+              id="open-studio-rating-btn"
+              class="btn-accent"
+              style="padding: 0.75rem 1.25rem; font-size: 0.75rem; align-self: flex-start;"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+              Rate My Work
+            </button>
+          </div>
+
+          <div id="reviews-grid" class="projects-grid three-cols"></div>
+          <div id="reviews-toggle-wrap" style="margin-top: 2rem; text-align: center;" class="hidden">
+            <button
+              type="button"
+              id="reviews-toggle-btn"
+              class="btn-outline"
+              style="padding: 0.625rem 1.25rem; font-size: 0.75rem;"
+            >
+              View All Reviews
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. CONTACT -->
+      <section id="contact" class="section-pad">
+        <div class="container">
+          <div class="contact-grid">
+            <div>
+              <p class="eyebrow">Start a Project</p>
+              <h2 class="section-title">Ready to Scale Your Next Winning Creative?</h2>
+              <p style="margin-top: 1rem; font-size: 1rem; color: var(--muted); line-height: 1.65;">
+                Share your product, target platform, and campaign goals. I&apos;ll reply within 24 hours with a tailored creative concept and hook roadmap.
+              </p>
+
+              <div
+                style="margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--border); display: flex; flex-direction: column; gap: 1rem; font-size: 0.875rem; color: #d4d4d8;"
+              >
+                <a href="mailto:yashjoshii9784@gmail.com">Email: yashjoshii9784@gmail.com</a>
+                <a href="tel:+919784208502">Mobile: +91 9784208502</a>
+                <a href="https://wa.me/919784208502" target="_blank" rel="noopener noreferrer">
+                  WhatsApp: +91 9784208502
+                </a>
+              </div>
+            </div>
+
+            <div>
+              <form id="contact-form" class="form-card" style="display: flex; flex-direction: column; gap: 1.25rem;">
+                <div class="form-row-2">
+                  <div>
+                    <label for="contact-name" class="field-label">Your Name</label>
+                    <input id="contact-name" type="text" required class="field-input" placeholder="Alex Morgan" />
+                  </div>
+                  <div>
+                    <label for="contact-email" class="field-label">Work Email</label>
+                    <input id="contact-email" type="email" required class="field-input" placeholder="alex@brand.com" />
+                  </div>
+                </div>
+
+                <div class="form-row-2">
+                  <div>
+                    <label for="contact-brand" class="field-label">Brand / Company</label>
+                    <input id="contact-brand" type="text" class="field-input" placeholder="Aura Botanicals" />
+                  </div>
+                  <div>
+                    <label for="contact-service" class="field-label">Ad Format Needed</label>
+                    <select id="contact-service" class="field-input"></select>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="contact-message" class="field-label">Project Brief &amp; Goals</label>
+                  <textarea
+                    id="contact-message"
+                    rows="4"
+                    required
+                    class="field-input"
+                    style="resize: none;"
+                    placeholder="Tell me about your product, target channels (TikTok, Meta, YouTube), and timeline..."
+                  ></textarea>
+                </div>
+
+                <div>
+                  <button
+                    type="submit"
+                    id="contact-submit-btn"
+                    class="btn-accent"
+                    style="padding: 0.875rem 1.75rem; font-size: 0.875rem;"
+                  >
+                    Send Campaign Inquiry
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <p class="font-display" style="font-size: 1rem; font-weight: 700;">
+            Vyro Studio <span class="brand-sub">/ Portfolio</span>
+          </p>
+          <p style="margin-top: 0.25rem; font-size: 0.75rem; color: var(--subtle);">
+            &copy; <span id="footer-year"></span> Vyro Studio. All rights reserved.
+          </p>
+        </div>
+
+        <div style="display: flex; flex-wrap: wrap; gap: 1.5rem; font-size: 0.75rem; color: var(--muted);">
+          <a href="mailto:yashjoshii9784@gmail.com">Email</a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="/admin">Admin Dashboard</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- VIDEO MODAL -->
+    <div id="video-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+      <div class="modal-panel">
+        <div class="modal-header">
+          <div style="min-width: 0;">
+            <p id="vm-subtitle" style="font-size: 0.75rem; color: var(--muted); margin-bottom: 0.25rem;"></p>
+            <h3 id="vm-title" style="font-size: 1.125rem; font-weight: 600;"></h3>
+          </div>
+          <button type="button" id="vm-close" class="icon-close-btn" aria-label="Close video modal">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+        <div style="background: #000; aspect-ratio: 16 / 9; width: 100%; display: flex; align-items: center; justify-content: center;">
+          <video id="vm-video" controls playsinline style="width: 100%; height: 100%; object-fit: contain;"></video>
+        </div>
+        <div style="padding: 1rem 1.25rem; border-top: 1px solid rgba(255, 255, 255, 0.1);">
+          <p id="vm-desc" style="font-size: 0.875rem; color: #d4d4d8; line-height: 1.6;"></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- DESIGN LIGHTBOX MODAL -->
+    <div id="design-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+      <div class="modal-panel">
+        <div class="modal-header">
+          <div style="min-width: 0;">
+            <p id="dm-subtitle" style="font-size: 0.75rem; color: var(--muted); margin-bottom: 0.25rem;"></p>
+            <h3 id="dm-title" style="font-size: 1.125rem; font-weight: 600;"></h3>
+          </div>
+          <button type="button" id="dm-close" class="icon-close-btn" aria-label="Close design modal">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+        <div
+          id="dm-body"
+          style="background: var(--bg); display: flex; align-items: center; justify-content: center; max-height: 70vh; overflow: hidden;"
+        ></div>
+        <div style="padding: 1rem 1.25rem; border-top: 1px solid rgba(255, 255, 255, 0.1);">
+          <p id="dm-desc" style="font-size: 0.875rem; color: #d4d4d8; line-height: 1.6;"></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- RATING MODAL -->
+    <div id="rating-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+      <div class="modal-panel narrow">
+        <div class="modal-header">
+          <div>
+            <h2 style="font-size: 1.125rem; font-weight: 700;">Rate Vyro Studio&apos;s Work</h2>
+            <p style="font-size: 0.75rem; color: var(--muted); margin-top: 0.125rem;">
+              Share your star rating and feedback to help brands evaluate our creative quality.
+            </p>
+          </div>
+          <button type="button" id="rm-close" class="icon-close-btn" aria-label="Close rating modal">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <form id="rating-form" style="padding: 1.5rem; display: flex; flex-direction: column; gap: 1.125rem;">
+          <div>
+            <label for="rm-target" class="field-label">Work Being Rated</label>
+            <select id="rm-target" class="field-input"></select>
+          </div>
+
+          <div>
+            <span class="field-label">Your Star Rating *</span>
+            <div
+              style="display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.75rem 1rem; border-radius: 0.75rem; background: var(--bg); border: 1px solid rgba(255,255,255,0.1);"
+            >
+              <div id="rm-stars" class="stars-row" style="gap: 0.35rem;"></div>
+              <span id="rm-star-label" class="tabular-nums" style="font-size: 0.75rem; font-weight: 500; color: var(--accent);">
+                5.0 · Exceptional Quality
+              </span>
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div>
+              <label for="rm-name" class="field-label">Your Name *</label>
+              <input id="rm-name" type="text" required class="field-input" placeholder="e.g. Aarav Mehta" />
+            </div>
+            <div>
+              <label for="rm-company" class="field-label">Brand / Role (Optional)</label>
+              <input id="rm-company" type="text" class="field-input" placeholder="e.g. Founder · GlowLab" />
+            </div>
+          </div>
+
+          <div>
+            <label for="rm-comment" class="field-label">Short Review (Optional)</label>
+            <textarea
+              id="rm-comment"
+              rows="3"
+              class="field-input"
+              style="resize: none;"
+              placeholder="Share what stood out about the creative quality, hooks, or design..."
+            ></textarea>
+          </div>
+
+          <div style="display: flex; justify-content: flex-end; gap: 0.75rem; padding-top: 0.5rem;">
+            <button type="button" id="rm-cancel" class="btn-outline" style="padding: 0.625rem 1rem; font-size: 0.75rem;">
+              Cancel
+            </button>
+            <button type="submit" class="btn-accent" style="padding: 0.625rem 1.25rem; font-size: 0.75rem;">
+              Submit Rating
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- FLOATING WHATSAPP POPUP -->
+    <div class="wa-widget">
+      <div id="wa-popup" class="wa-popup hidden" role="dialog" aria-label="WhatsApp quick chat">
+        <div
+          style="padding: 0.875rem 1rem; border-bottom: 1px solid rgba(255,255,255,0.1); background: var(--surface-3); display: flex; align-items: center; justify-content: space-between; gap: 0.75rem;"
+        >
+          <div>
+            <p class="font-display" style="font-size: 0.875rem; font-weight: 600;">Chat with Yash on WhatsApp</p>
+            <p style="font-size: 0.6875rem; color: var(--muted);">+91 9784208502</p>
+          </div>
+          <button type="button" id="wa-close" class="icon-close-btn" aria-label="Close WhatsApp popup">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <div style="padding: 1rem; display: flex; flex-direction: column; gap: 0.75rem;">
+          <label for="wa-draft" style="font-size: 0.75rem; color: var(--muted);">Tell us about your product:</label>
+          <textarea
+            id="wa-draft"
+            rows="3"
+            class="field-input"
+            style="font-size: 0.75rem; resize: none;"
+          >Hi Yash, I'd like to get an AI UGC ad created for my product.</textarea>
+          <a
+            id="wa-send-link"
+            href="https://wa.me/919784208502"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-accent"
+            style="width: 100%; padding: 0.625rem 1rem; font-size: 0.75rem;"
+          >
+            Continue to WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <button type="button" id="wa-trigger" class="wa-trigger" aria-expanded="false">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+        </svg>
+        <span>WhatsApp</span>
+      </button>
+    </div>
+
+    <div id="toast" class="toast-box hidden" role="status" aria-live="polite"></div>
+
+    <script>
+      (function () {
+        const CATEGORIES = [
+          'All Projects',
+          'Beauty & Skincare',
+          'Fashion',
+          'Food & Beverage',
+          'Technology',
+          'Fitness',
+          'E-commerce',
+          'Product Commercials',
+        ];
+
+        const DISCIPLINES = [
+          'All Designs',
+          'Ad Creatives',
+          'Brand Identity',
+          'Social Media',
+          'Packaging',
+          'Poster & Print',
+          'Thumbnails',
+        ];
+
+        const SERVICES = [
+          {
+            num: '01.',
+            title: 'AI UGC Video Ads',
+            summary:
+              'High-converting direct-response creatives engineered with scroll-stopping 3-second hooks, native pacing, and conversion-tested CTAs.',
+            fit: 'TikTok · Meta Reels · Shorts',
+          },
+          {
+            num: '02.',
+            title: 'AI Influencer Videos',
+            summary:
+              'Consistent, photorealistic AI brand ambassadors tailored to your demographic—delivering authentic creator energy without talent bottlenecks.',
+            fit: 'Always-On Paid Social · Launches',
+          },
+          {
+            num: '03.',
+            title: 'AI Product Commercials',
+            summary:
+              'Studio-lit macro product cinematography blended with dynamic motion design and luxury soundscapes for flagship brand storytelling.',
+            fit: 'Hero Landing Pages · YouTube',
+          },
+          {
+            num: '04.',
+            title: 'AI Talking Head Videos',
+            summary:
+              'Hyper-natural lip-sync spokesperson explainers and founder-style breakdowns localized across languages at fraction-of-studio speed.',
+            fit: 'Retargeting · SaaS & D2C Onboarding',
+          },
+          {
+            num: '05.',
+            title: 'Social Media Ad Creatives',
+            summary:
+              'Modular hook, body, and CTA matrices built for rapid media-buying experimentation—giving growth teams 15+ testable variations per sprint.',
+            fit: 'Performance Media Buying',
+          },
+          {
+            num: '06.',
+            title: 'Graphic Design & Visuals',
+            summary:
+              'Static performance ad carousels, brand identity kits, packaging layouts, and high-CTR thumbnails designed with agency-grade typography.',
+            fit: 'Static Ads · Brand Systems',
+          },
+        ];
+
+        const RATING_LABELS = {
+          1: 'Needs Improvement',
+          2: 'Fair',
+          3: 'Good',
+          4: 'Great Work',
+          5: 'Exceptional Quality',
+        };
+
+        const DEFAULT_PROJECTS = [
+          {
+            id: 'proj-vitamin-c-serum',
+            title: 'The Man Company — 10% Vitamin C Face Serum',
+            description:
+              'High-converting AI skincare commercial highlighting citrus droplet physics, product texture, and bold benefit callouts for paid social feeds.',
+            category: 'Beauty & Skincare',
+            videoUrl: '/assets/aistudio/serum_953d32de.mp4',
+            thumbnailUrl: '/samples/vitamin_c_serum_thumb.jpg',
+            brandName: 'The Man Company',
+            platform: 'Instagram',
+            featured: true,
+          },
+          {
+            id: 'proj-sonus-anc',
+            title: 'Sonus Studio ANC — Creator Breakdown',
+            description:
+              'Studio-lit AI spokesperson walkthrough demonstrating spatial audio hardware craftsmanship and acoustic isolation for product launches.',
+            category: 'Technology',
+            videoUrl: '/samples/sonus_audio_ad.mp4',
+            thumbnailUrl: '/src/assets/images/thumb_tech_hardware_1796312089429.jpg',
+            brandName: 'Sonus Acoustics',
+            platform: 'YouTube',
+            featured: true,
+          },
+        ];
+
+        const DEFAULT_DESIGNS = [
+          {
+            id: 'gd-pilgrim-serum',
+            title: 'Pilgrim Natural Skincare — AI Model Ad Creative',
+            description:
+              'Hyper-realistic AI talent campaign visual integrating natural skincare product placement and warm editorial lighting for high-ROAS static ads.',
+            discipline: 'Ad Creatives',
+            imageUrl: '/assets/aistudio/AI_model_beside_serum_bottle_045d4b63_29d4b49d.png',
+            clientName: 'Pilgrim Skincare',
+            featured: true,
+          },
+          {
+            id: 'gd-noir-elite-poster',
+            title: 'Noir Élite — Luxury Perfume Advertising Poster',
+            description:
+              'Cinematic black-and-gold fragrance key visual pairing serif campaign typography with studio glass reflections and atmospheric smoke.',
+            discipline: 'Poster & Print',
+            imageUrl: '/assets/aistudio/Perfume_advertising_poster_design_a39f8dbb_2K_f503e01f.png',
+            clientName: 'Noir Élite',
+            featured: true,
+          },
+          {
+            id: 'gd-creator-thumbnail-pack',
+            title: 'High-CTR YouTube & Reels Cover Pack',
+            description:
+              'Modular thumbnail templates designed with clear visual hierarchy and focal contrast for creator retention.',
+            discipline: 'Thumbnails',
+            imageUrl: '',
+            clientName: 'Creator Growth Lab',
+            featured: false,
+          },
+        ];
+
+        const DEFAULT_RATINGS = [
+          {
+            id: 'rate-aura-1',
+            targetType: 'project',
+            targetId: 'proj-vitamin-c-serum',
+            targetTitle: 'The Man Company — 10% Vitamin C Face Serum',
+            reviewerName: 'Elena Vance',
+            companyName: 'Head of Growth · Skincare D2C',
+            rating: 5,
+            comment:
+              'Our Meta CPA had plateaued for four months. Switching to Vyro Studio’s AI UGC hook variations cut customer acquisition cost by 34% inside the first 18 days.',
+          },
+          {
+            id: 'rate-sonus-2',
+            targetType: 'project',
+            targetId: 'proj-sonus-anc',
+            targetTitle: 'Sonus Studio ANC — Creator Breakdown',
+            reviewerName: 'Marcus Chen',
+            companyName: 'VP of Brand · Sonus Acoustics',
+            rating: 5,
+            comment:
+              'We launched three regional markets simultaneously without flying a film crew. The AI spokesperson breakdowns outperformed our traditional studio spot by 2.6x.',
+          },
+          {
+            id: 'rate-design-4',
+            targetType: 'design',
+            targetId: 'gd-pilgrim-serum',
+            targetTitle: 'Pilgrim Natural Skincare — AI Model Ad Creative',
+            reviewerName: 'Rohan Malhotra',
+            companyName: 'Performance Lead · D2C Collective',
+            rating: 5,
+            comment:
+              'Clean typography and sharp product hierarchy. Our static ad click-through rate jumped immediately after launching the visual set.',
+          },
+        ];
+
+        const STORAGE_RATINGS_KEY = 'vyro_static_ratings_v1';
+        let projects = [...DEFAULT_PROJECTS];
+        let graphicDesigns = [...DEFAULT_DESIGNS];
+        let ratings = loadLocalRatings();
+        let selectedCategory = 'All Projects';
+        let selectedDiscipline = 'All Designs';
+        let showAllReviews = false;
+        let currentModalStar = 5;
+
+        function loadLocalRatings() {
+          try {
+            const raw = localStorage.getItem(STORAGE_RATINGS_KEY);
+            if (raw) {
+              const parsed = JSON.parse(raw);
+              if (Array.isArray(parsed) && parsed.length > 0) return parsed;
+            }
+          } catch {}
+          return [...DEFAULT_RATINGS];
+        }
+
+        function saveLocalRatings(list) {
+          try {
+            localStorage.setItem(STORAGE_RATINGS_KEY, JSON.stringify(list));
+          } catch {}
+        }
+
+        function esc(str) {
+          return String(str || '')
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;');
+        }
+
+        function starSvg(active, size = 14) {
+          return `<svg width="${size}" height="${size}" viewBox="0 0 24 24" class="star-svg ${active ? 'active' : ''}"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>`;
+        }
+
+        function showToast(msg, isError = false) {
+          const el = document.getElementById('toast');
+          el.textContent = msg;
+          el.className = 'toast-box' + (isError ? ' error' : '');
+          clearTimeout(el._timer);
+          el._timer = setTimeout(() => el.classList.add('hidden'), 3800);
+        }
+
+        function getRatingStats() {
+          const byTarget = new Map();
+          let sumAll = 0;
+          for (const r of ratings) {
+            sumAll += Number(r.rating) || 5;
+            const key = `${r.targetType}:${r.targetId}`;
+            const cur = byTarget.get(key) || { sum: 0, count: 0, avg: 0 };
+            cur.sum += Number(r.rating) || 5;
+            cur.count += 1;
+            cur.avg = cur.sum / cur.count;
+            byTarget.set(key, cur);
+          }
+          const totalCount = ratings.length;
+          const overallAvg = totalCount ? sumAll / totalCount : 5.0;
+          return { byTarget, totalCount, overallAvg };
+        }
+
+        function renderFilters() {
+          const pf = document.getElementById('project-filters');
+          pf.innerHTML = CATEGORIES.map(
+            (cat) =>
+              `<button type="button" class="filter-tab ${cat === selectedCategory ? 'active' : ''}" data-cat="${esc(cat)}">${esc(cat)}</button>`,
+          ).join('');
+
+          const df = document.getElementById('design-filters');
+          df.innerHTML = DISCIPLINES.map(
+            (disc) =>
+              `<button type="button" class="filter-tab ${disc === selectedDiscipline ? 'active' : ''}" data-disc="${esc(disc)}">${esc(disc)}</button>`,
+          ).join('');
+        }
+
+        function renderProjects() {
+          const grid = document.getElementById('projects-grid');
+          const list =
+            selectedCategory === 'All Projects'
+              ? projects
+              : projects.filter((p) => p.category === selectedCategory);
+
+          grid.className = `projects-grid ${list.length === 2 ? 'two-cols' : 'three-cols'}`;
+
+          if (list.length === 0) {
+            grid.innerHTML = `<div class="card" style="padding:3rem 1.5rem;text-align:center;grid-column:1/-1;"><p style="color:var(--muted);">No published projects in ${esc(selectedCategory)}.</p></div>`;
+            return;
+          }
+
+          const { byTarget } = getRatingStats();
+          grid.innerHTML = list
+            .map((p) => {
+              const stat = byTarget.get(`project:${p.id}`) || { avg: 0, count: 0 };
+              const stars = [1, 2, 3, 4, 5]
+                .map(
+                  (s) =>
+                    `<button type="button" class="star-btn" data-rate-type="project" data-rate-id="${esc(p.id)}" data-rate-title="${esc(p.title)}" data-rate-val="${s}" aria-label="Rate ${s} stars">${starSvg(s <= Math.round(stat.avg))}</button>`,
+                )
+                .join('');
+
+              return `
+                <article class="card">
+                  <div class="card-media aspect-4-3" data-play-id="${esc(p.id)}" role="button" tabindex="0">
+                    ${
+                      p.thumbnailUrl
+                        ? `<img src="${esc(p.thumbnailUrl)}" alt="${esc(p.title)}" onerror="this.style.display='none'" />`
+                        : `<div class="slot-placeholder"><span class="font-mono" style="font-size:0.75rem;color:var(--accent)">${esc(p.category)}</span></div>`
+                    }
+                    <div class="card-media-grad"></div>
+                    <button type="button" class="play-pill">Play Video</button>
+                  </div>
+                  <div class="card-body">
+                    <div class="card-meta">
+                      ${p.featured ? '<span style="color:var(--accent);font-weight:500;">Featured</span><span>·</span>' : ''}
+                      <span>${esc(p.category)}</span>
+                      <span>·</span>
+                      <span>${esc(p.platform)}</span>
+                      ${p.brandName ? `<span>·</span><span>${esc(p.brandName)}</span>` : ''}
+                    </div>
+                    <h3 class="card-title">${esc(p.title)}</h3>
+                    <p class="card-desc">${esc(p.description)}</p>
+                    <div class="rating-bar">
+                      <div class="stars-row">${stars}</div>
+                      <button type="button" class="rating-count-btn" data-rate-type="project" data-rate-id="${esc(p.id)}" data-rate-title="${esc(p.title)}" data-rate-val="5">
+                        ${stat.count > 0 ? `${stat.avg.toFixed(1)} (${stat.count})` : 'Rate work'}
+                      </button>
+                    </div>
+                  </div>
+                </article>`;
+            })
+            .join('');
+        }
+
+        function renderDesigns() {
+          const grid = document.getElementById('designs-grid');
+          const list =
+            selectedDiscipline === 'All Designs'
+              ? graphicDesigns
+              : graphicDesigns.filter((d) => d.discipline === selectedDiscipline);
+
+          if (list.length === 0) {
+            grid.innerHTML = `<div class="card" style="padding:3rem 1.5rem;text-align:center;grid-column:1/-1;"><p style="color:var(--muted);">No graphic design work in ${esc(selectedDiscipline)}.</p></div>`;
+            return;
+          }
+
+          const { byTarget } = getRatingStats();
+          grid.innerHTML = list
+            .map((d) => {
+              const stat = byTarget.get(`design:${d.id}`) || { avg: 0, count: 0 };
+              const stars = [1, 2, 3, 4, 5]
+                .map(
+                  (s) =>
+                    `<button type="button" class="star-btn" data-rate-type="design" data-rate-id="${esc(d.id)}" data-rate-title="${esc(d.title)}" data-rate-val="${s}" aria-label="Rate ${s} stars">${starSvg(s <= Math.round(stat.avg))}</button>`,
+                )
+                .join('');
+
+              const artwork = d.imageUrl
+                ? `<img src="${esc(d.imageUrl)}" alt="${esc(d.title)}" onerror="this.parentElement.innerHTML='<div class=slot-placeholder><span class=font-mono style=font-size:11px;color:var(--muted)>${esc(d.discipline)}</span><p class=font-display style=font-size:1.25rem;font-weight:700>${esc(d.title)}</p><div style=height:4px;width:4rem;background:var(--accent)></div></div>'" />`
+                : `<div class="slot-placeholder">
+                    <div class="font-mono" style="font-size:11px;color:var(--muted);">${esc(d.discipline)}</div>
+                    <div style="margin:auto 0;">
+                      <p class="font-display" style="font-size:1.25rem;font-weight:700;line-height:1.2;">${esc(d.title)}</p>
+                      ${d.clientName ? `<p style="margin-top:0.5rem;font-size:0.75rem;color:var(--accent);">${esc(d.clientName)}</p>` : ''}
+                    </div>
+                    <div style="height:4px;width:4rem;background:var(--accent);"></div>
+                  </div>`;
+
+              return `
+                <article class="card">
+                  <div class="card-media aspect-9-16" data-design-id="${esc(d.id)}" role="button" tabindex="0">
+                    ${artwork}
+                    <div class="card-media-grad"></div>
+                    <span class="view-pill">View</span>
+                  </div>
+                  <div class="card-body">
+                    <div class="card-meta">
+                      ${d.featured ? '<span style="color:var(--accent);font-weight:500;">Featured</span><span>·</span>' : ''}
+                      <span>${esc(d.discipline)}</span>
+                      ${d.clientName ? `<span>·</span><span>${esc(d.clientName)}</span>` : ''}
+                    </div>
+                    <h3 class="card-title" style="font-size:1rem;">${esc(d.title)}</h3>
+                    <p class="card-desc" style="font-size:0.75rem;">${esc(d.description)}</p>
+                    <div class="rating-bar">
+                      <div class="stars-row">${stars}</div>
+                      <button type="button" class="rating-count-btn" data-rate-type="design" data-rate-id="${esc(d.id)}" data-rate-title="${esc(d.title)}" data-rate-val="5">
+                        ${stat.count > 0 ? `${stat.avg.toFixed(1)} (${stat.count})` : 'Rate work'}
+                      </button>
+                    </div>
+                  </div>
+                </article>`;
+            })
+            .join('');
+        }
+
+        function renderServices() {
+          const container = document.getElementById('services-list');
+          const select = document.getElementById('contact-service');
+          container.innerHTML = SERVICES.map(
+            (s) => `
+              <div class="service-row">
+                <div style="display:flex;align-items:baseline;gap:1rem;">
+                  <span class="font-mono tabular-nums" style="font-size:0.875rem;color:var(--accent);">${s.num}</span>
+                  <h3 style="font-size:1.35rem;font-weight:600;">${esc(s.title)}</h3>
+                </div>
+                <p style="font-size:0.9375rem;color:var(--muted);line-height:1.6;">${esc(s.summary)}</p>
+                <div style="display:flex;align-items:center;justify-content:space-between;gap:1rem;">
+                  <span style="font-size:0.75rem;color:var(--subtle);">${esc(s.fit)}</span>
+                  <button type="button" data-inquire-service="${esc(s.title)}" style="background:none;border:none;color:var(--accent);font-size:0.75rem;font-weight:600;cursor:pointer;">
+                    Inquire &rarr;
+                  </button>
+                </div>
+              </div>`,
+          ).join('');
+
+          select.innerHTML = SERVICES.map(
+            (s) => `<option value="${esc(s.title)}">${esc(s.title)}</option>`,
+          ).join('');
+        }
+
+        function renderRatingsSection() {
+          const { overallAvg, totalCount } = getRatingStats();
+          document.getElementById('hero-avg-rating').textContent = overallAvg.toFixed(1);
+          document.getElementById('hero-rating-count').textContent =
+            `Average client rating (${totalCount} ${totalCount === 1 ? 'review' : 'reviews'})`;
+
+          document.getElementById('overall-rating-score').textContent = `${overallAvg.toFixed(1)} / 5.0`;
+          document.getElementById('overall-rating-count').textContent =
+            `Based on ${totalCount} ${totalCount === 1 ? 'rating' : 'ratings'}`;
+          document.getElementById('overall-stars-row').innerHTML = [1, 2, 3, 4, 5]
+            .map((s) => starSvg(s <= Math.round(overallAvg), 16))
+            .join('');
+
+          const visible = showAllReviews ? ratings : ratings.slice(0, 6);
+          document.getElementById('reviews-grid').innerHTML = visible
+            .map(
+              (item) => `
+              <blockquote class="review-card">
+                <div>
+                  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+                    <div class="stars-row">${[1, 2, 3, 4, 5].map((s) => starSvg(s <= item.rating, 16)).join('')}</div>
+                    <span class="font-mono tabular-nums" style="font-size:0.75rem;color:var(--muted);">${item.rating}.0</span>
+                  </div>
+                  <p style="font-size:0.9375rem;color:#e4e4e7;line-height:1.65;">
+                    ${item.comment ? `&ldquo;${esc(item.comment)}&rdquo;` : `Rated ${item.rating} out of 5 stars for creative direction and execution.`}
+                  </p>
+                </div>
+                <footer style="margin-top:1.75rem;padding-top:1.25rem;border-top:1px solid var(--border);">
+                  <p class="font-display" style="font-size:0.875rem;font-weight:600;">${esc(item.reviewerName)}</p>
+                  <p style="font-size:0.75rem;color:var(--muted);margin-top:0.15rem;">
+                    ${esc(item.companyName || 'Client Review')} · ${esc(item.targetTitle)}
+                  </p>
+                </footer>
+              </blockquote>`,
+            )
+            .join('');
+
+          const toggleWrap = document.getElementById('reviews-toggle-wrap');
+          const toggleBtn = document.getElementById('reviews-toggle-btn');
+          if (ratings.length > 6) {
+            toggleWrap.classList.remove('hidden');
+            toggleBtn.textContent = showAllReviews
+              ? 'Show Fewer Reviews'
+              : `View All ${ratings.length} Ratings & Reviews`;
+          } else {
+            toggleWrap.classList.add('hidden');
+          }
+        }
+
+        function openVideoModal({ title, subtitle, description, videoUrl, posterUrl }) {
+          const modal = document.getElementById('video-modal');
+          const video = document.getElementById('vm-video');
+          document.getElementById('vm-title').textContent = title;
+          document.getElementById('vm-subtitle').textContent = subtitle || '';
+          document.getElementById('vm-desc').textContent = description || '';
+          video.src = videoUrl;
+          if (posterUrl) video.poster = posterUrl;
+          modal.classList.remove('hidden');
+          video.play().catch(() => {});
+        }
+
+        function closeVideoModal() {
+          const modal = document.getElementById('video-modal');
+          const video = document.getElementById('vm-video');
+          video.pause();
+          video.removeAttribute('src');
+          modal.classList.add('hidden');
+        }
+
+        function openDesignModal(design) {
+          const modal = document.getElementById('design-modal');
+          document.getElementById('dm-title').textContent = design.title;
+          document.getElementById('dm-subtitle').textContent = [design.discipline, design.clientName]
+            .filter(Boolean)
+            .join(' · ');
+          document.getElementById('dm-desc').textContent = design.description || '';
+          const body = document.getElementById('dm-body');
+          body.innerHTML = design.imageUrl
+            ? `<img src="${esc(design.imageUrl)}" alt="${esc(design.title)}" style="max-height:70vh;width:auto;object-fit:contain;" />`
+            : `<div style="padding:5rem 2rem;text-align:center;"><p class="font-display" style="font-size:1.25rem;font-weight:600;">${esc(design.title)}</p></div>`;
+          modal.classList.remove('hidden');
+        }
+
+        function renderModalStars() {
+          const starsWrap = document.getElementById('rm-stars');
+          starsWrap.innerHTML = [1, 2, 3, 4, 5]
+            .map(
+              (s) =>
+                `<button type="button" class="star-btn" data-rm-star="${s}" aria-label="Rate ${s} stars">${starSvg(s <= currentModalStar, 24)}</button>`,
+            )
+            .join('');
+          document.getElementById('rm-star-label').textContent =
+            `${currentModalStar}.0 · ${RATING_LABELS[currentModalStar]}`;
+        }
+
+        function openRatingModal(targetType = 'studio', targetId = 'studio', initialStar = 5) {
+          const select = document.getElementById('rm-target');
+          let opts = `<option value="studio:studio">Overall Studio &amp; Production Quality</option>`;
+          if (projects.length) {
+            opts += `<optgroup label="AI UGC Video Ads">${projects
+              .map((p) => `<option value="project:${esc(p.id)}">Video: ${esc(p.title)}</option>`)
+              .join('')}</optgroup>`;
+          }
+          if (graphicDesigns.length) {
+            opts += `<optgroup label="Graphic Design &amp; Visuals">${graphicDesigns
+              .map((d) => `<option value="design:${esc(d.id)}">Design: ${esc(d.title)}</option>`)
+              .join('')}</optgroup>`;
+          }
+          select.innerHTML = opts;
+          select.value = `${targetType}:${targetId}`;
+          currentModalStar = initialStar;
+          renderModalStars();
+          document.getElementById('rating-modal').classList.remove('hidden');
+        }
+
+        function bindEvents() {
+          document.getElementById('footer-year').textContent = new Date().getFullYear();
+
+          document.addEventListener('click', (e) => {
+            const scrollBtn = e.target.closest('[data-scroll]');
+            if (scrollBtn) {
+              const target = document.getElementById(scrollBtn.getAttribute('data-scroll'));
+              document.getElementById('mobile-drawer').classList.add('hidden');
+              if (target) target.scrollIntoView({ behavior: 'smooth' });
+              return;
+            }
+
+            const catBtn = e.target.closest('[data-cat]');
+            if (catBtn) {
+              selectedCategory = catBtn.getAttribute('data-cat');
+              renderFilters();
+              renderProjects();
+              return;
+            }
+
+            const discBtn = e.target.closest('[data-disc]');
+            if (discBtn) {
+              selectedDiscipline = discBtn.getAttribute('data-disc');
+              renderFilters();
+              renderDesigns();
+              return;
+            }
+
+            const inqBtn = e.target.closest('[data-inquire-service]');
+            if (inqBtn) {
+              document.getElementById('contact-service').value = inqBtn.getAttribute('data-inquire-service');
+              document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+              return;
+            }
+
+            const playCard = e.target.closest('[data-play-id]');
+            if (playCard) {
+              const found = projects.find((p) => p.id === playCard.getAttribute('data-play-id'));
+              if (found) {
+                openVideoModal({
+                  title: found.title,
+                  subtitle: [found.category, found.platform, found.brandName].filter(Boolean).join(' · '),
+                  description: found.description,
+                  videoUrl: found.videoUrl,
+                  posterUrl: found.thumbnailUrl,
+                });
+              }
+              return;
+            }
+
+            const designCard = e.target.closest('[data-design-id]');
+            if (designCard) {
+              const found = graphicDesigns.find((d) => d.id === designCard.getAttribute('data-design-id'));
+              if (found) openDesignModal(found);
+              return;
+            }
+
+            const rateBtn = e.target.closest('[data-rate-type]');
+            if (rateBtn) {
+              openRatingModal(
+                rateBtn.getAttribute('data-rate-type'),
+                rateBtn.getAttribute('data-rate-id'),
+                Number(rateBtn.getAttribute('data-rate-val')) || 5,
+              );
+              return;
+            }
+
+            const rmStar = e.target.closest('[data-rm-star]');
+            if (rmStar) {
+              currentModalStar = Number(rmStar.getAttribute('data-rm-star'));
+              renderModalStars();
+            }
+          });
+
+          document.getElementById('mobile-menu-toggle').addEventListener('click', () => {
+            document.getElementById('mobile-drawer').classList.toggle('hidden');
+          });
+
+          document.getElementById('hero-sample-trigger').addEventListener('click', () => {
+            openVideoModal({
+              title: 'Vyro Studio — Sample Project',
+              subtitle: 'Sample Preview · Custom Production Available',
+              description:
+                'This is just a sample to show what is possible—share your product with our team and we can craft a much stronger, custom-tailored AI UGC commercial built specifically to convert for your brand.',
+              videoUrl: '/assets/aistudio/Perfume_commercial_script_8843d664_c41a67e1.mp4',
+              posterUrl: '/src/assets/images/hero_ugc_director_1796312089380.jpg',
+            });
+          });
+
+          document.getElementById('book-graphic-btn').addEventListener('click', () => {
+            document.getElementById('contact-service').value = 'Graphic Design & Visuals';
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+          });
+
+          document.getElementById('open-studio-rating-btn').addEventListener('click', () => {
+            openRatingModal('studio', 'studio', 5);
+          });
+
+          document.getElementById('reviews-toggle-btn').addEventListener('click', () => {
+            showAllReviews = !showAllReviews;
+            renderRatingsSection();
+          });
+
+          // Modals close
+          document.getElementById('vm-close').addEventListener('click', closeVideoModal);
+          document.getElementById('video-modal').addEventListener('click', (e) => {
+            if (e.target.id === 'video-modal') closeVideoModal();
+          });
+          document.getElementById('dm-close').addEventListener('click', () => {
+            document.getElementById('design-modal').classList.add('hidden');
+          });
+          document.getElementById('design-modal').addEventListener('click', (e) => {
+            if (e.target.id === 'design-modal') document.getElementById('design-modal').classList.add('hidden');
+          });
+          document.getElementById('rm-close').addEventListener('click', () => {
+            document.getElementById('rating-modal').classList.add('hidden');
+          });
+          document.getElementById('rm-cancel').addEventListener('click', () => {
+            document.getElementById('rating-modal').classList.add('hidden');
+          });
+          document.getElementById('rating-modal').addEventListener('click', (e) => {
+            if (e.target.id === 'rating-modal') document.getElementById('rating-modal').classList.add('hidden');
+          });
+
+          document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+              closeVideoModal();
+              document.getElementById('design-modal').classList.add('hidden');
+              document.getElementById('rating-modal').classList.add('hidden');
+            }
+          });
+
+          // Rating submit (API if present, localStorage fallback)
+          document.getElementById('rating-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const [targetType, ...rest] = document.getElementById('rm-target').value.split(':');
+            const targetId = rest.join(':') || 'studio';
+            const reviewerName = document.getElementById('rm-name').value.trim();
+            const companyName = document.getElementById('rm-company').value.trim();
+            const comment = document.getElementById('rm-comment').value.trim();
+
+            if (reviewerName.length < 2) {
+              showToast('Please enter your name (min 2 characters).', true);
+              return;
+            }
+
+            let targetTitle = 'Vyro Studio Overall Work';
+            if (targetType === 'project') {
+              targetTitle = (projects.find((p) => p.id === targetId) || {}).title || targetTitle;
+            } else if (targetType === 'design') {
+              targetTitle = (graphicDesigns.find((d) => d.id === targetId) || {}).title || targetTitle;
+            }
+
+            const entry = {
+              id: 'rate-' + Date.now(),
+              targetType,
+              targetId,
+              targetTitle,
+              reviewerName,
+              companyName: companyName || 'Client Review',
+              rating: currentModalStar,
+              comment,
+              createdAt: new Date().toISOString(),
+            };
+
+            try {
+              const res = await fetch('/api/ratings', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(entry),
+              });
+              if (res.ok) {
+                const saved = await res.json();
+                ratings.unshift(saved);
+              } else {
+                ratings.unshift(entry);
+              }
+            } catch {
+              ratings.unshift(entry);
+            }
+
+            saveLocalRatings(ratings);
+            renderProjects();
+            renderDesigns();
+            renderRatingsSection();
+            document.getElementById('rating-form').reset();
+            document.getElementById('rating-modal').classList.add('hidden');
+            showToast('Thank you! Your rating is now live.');
+          });
+
+          // Contact submit (API if present, confirmation toast fallback)
+          document.getElementById('contact-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const payload = {
+              name: document.getElementById('contact-name').value.trim(),
+              email: document.getElementById('contact-email').value.trim(),
+              brand: document.getElementById('contact-brand').value.trim(),
+              projectType: document.getElementById('contact-service').value,
+              message: document.getElementById('contact-message').value.trim(),
+            };
+
+            try {
+              await fetch('/api/inquiries', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload),
+              });
+            } catch {}
+
+            document.getElementById('contact-form').reset();
+            showToast('Inquiry received. I will respond within 24 hours.');
+          });
+
+          // WhatsApp popup
+          const waPopup = document.getElementById('wa-popup');
+          const waTrigger = document.getElementById('wa-trigger');
+          const waDraft = document.getElementById('wa-draft');
+          const waLink = document.getElementById('wa-send-link');
+
+          function updateWaHref() {
+            const msg = waDraft.value.trim() || "Hi Yash, I'd like to get an AI UGC ad created for my product.";
+            waLink.href = `https://wa.me/919784208502?text=${encodeURIComponent(msg)}`;
+          }
+          waDraft.addEventListener('input', updateWaHref);
+          updateWaHref();
+
+          waTrigger.addEventListener('click', () => {
+            const hidden = waPopup.classList.toggle('hidden');
+            waTrigger.setAttribute('aria-expanded', String(!hidden));
+          });
+          document.getElementById('wa-close').addEventListener('click', () => {
+            waPopup.classList.add('hidden');
+            waTrigger.setAttribute('aria-expanded', 'false');
+          });
+        }
+
+        async function hydrateFromApi() {
+          try {
+            const res = await fetch('/api/portfolio');
+            if (!res.ok) return;
+            const data = await res.json();
+            if (Array.isArray(data.projects) && data.projects.length) projects = data.projects;
+            if (Array.isArray(data.graphicDesigns) && data.graphicDesigns.length) graphicDesigns = data.graphicDesigns;
+            if (Array.isArray(data.ratings) && data.ratings.length) ratings = data.ratings;
+            renderProjects();
+            renderDesigns();
+            renderRatingsSection();
+          } catch {}
+        }
+
+        renderServices();
+        renderFilters();
+        renderProjects();
+        renderDesigns();
+        renderRatingsSection();
+        bindEvents();
+        hydrateFromApi();
+      })();
+    </script>
+  </body>
+</html>
